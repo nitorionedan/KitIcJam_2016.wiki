@@ -1,4 +1,4 @@
-Welcome to the KitIcJam_2016 wiki!<br/>
+<h2>Welcome to the KitIcJam_2016 wiki!<br/></>
 <br/>
 合作したくて合作してます。<br/>
 <br/>
